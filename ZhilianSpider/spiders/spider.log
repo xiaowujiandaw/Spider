@@ -1,0 +1,3640 @@
+2026-03-31 16:13:34 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 16:13:34 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 16:13:34 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 16:13:34 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 16:13:34 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 16:13:34 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 16:13:34 [scrapy.extensions.telnet] INFO: Telnet Password: fc591fb2bcbf2278
+2026-03-31 16:13:34 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 16:13:34 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 16:13:35 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 16:13:35 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 16:13:35 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2026-03-31 16:13:35 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 16:13:35 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 16:13:35 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 16:13:36 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 16:13:36 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 16:13:36 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 78341,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 1.192943,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 8, 13, 36, 352320, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 372053,
+ 'httpcompression/response_count': 1,
+ 'items_per_minute': 0.0,
+ 'log_count/DEBUG': 4,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': 60.0,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 8, 13, 35, 159377, tzinfo=datetime.timezone.utc)}
+2026-03-31 16:13:36 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-03-31 16:16:18 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 16:16:18 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 16:16:18 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 16:16:18 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 16:16:18 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 16:16:18 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 16:16:18 [scrapy.extensions.telnet] INFO: Telnet Password: e4fd67faddc5a45f
+2026-03-31 16:16:18 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 16:16:18 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 16:16:18 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 16:16:18 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 16:16:18 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2026-03-31 16:16:18 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 16:16:18 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 16:16:18 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 16:16:19 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 16:16:19 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 16:16:19 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 78954,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 0.822714,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 8, 16, 19, 380631, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 371668,
+ 'httpcompression/response_count': 1,
+ 'items_per_minute': None,
+ 'log_count/DEBUG': 4,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 8, 16, 18, 557917, tzinfo=datetime.timezone.utc)}
+2026-03-31 16:16:19 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-03-31 16:22:44 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 16:22:44 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 16:22:44 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 16:22:44 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 16:22:44 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 16:22:44 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 16:22:44 [scrapy.extensions.telnet] INFO: Telnet Password: a2ed88f34cb61d68
+2026-03-31 16:22:44 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 16:22:44 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 16:22:44 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 16:22:44 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 16:22:44 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2026-03-31 16:22:44 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 16:22:44 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 16:22:44 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 16:22:45 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 16:22:45 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 16:22:45 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 77499,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 0.78237,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 8, 22, 45, 712466, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 371839,
+ 'httpcompression/response_count': 1,
+ 'items_per_minute': None,
+ 'log_count/DEBUG': 4,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 8, 22, 44, 930096, tzinfo=datetime.timezone.utc)}
+2026-03-31 16:22:45 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-03-31 16:25:04 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 16:25:04 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 16:25:04 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 16:25:04 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 16:25:04 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 16:25:04 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 16:25:04 [scrapy.extensions.telnet] INFO: Telnet Password: df4ec18b4eb85abb
+2026-03-31 16:25:04 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 16:25:04 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 16:25:04 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 16:25:04 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 16:25:04 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2026-03-31 16:25:04 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 16:25:04 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 16:25:04 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 16:25:05 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 16:25:05 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 16:25:05 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 78433,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 0.543608,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 8, 25, 5, 481584, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 372819,
+ 'httpcompression/response_count': 1,
+ 'items_per_minute': None,
+ 'log_count/DEBUG': 4,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 8, 25, 4, 937976, tzinfo=datetime.timezone.utc)}
+2026-03-31 16:25:05 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-03-31 16:27:47 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 16:27:47 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 16:27:47 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 16:27:47 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 16:27:47 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 16:27:47 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 16:27:47 [scrapy.extensions.telnet] INFO: Telnet Password: c3b58355626b0178
+2026-03-31 16:27:47 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 16:27:47 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 16:27:47 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 16:27:47 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 16:27:47 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2026-03-31 16:27:47 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 16:27:47 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 16:27:47 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 16:27:48 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 16:27:48 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 16:27:48 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 78643,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 0.748744,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 8, 27, 48, 589021, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 373023,
+ 'httpcompression/response_count': 1,
+ 'items_per_minute': None,
+ 'log_count/DEBUG': 4,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 8, 27, 47, 840277, tzinfo=datetime.timezone.utc)}
+2026-03-31 16:27:48 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-03-31 16:28:23 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 16:28:23 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 16:28:23 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 16:28:23 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 16:28:23 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 16:28:23 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 16:28:23 [scrapy.extensions.telnet] INFO: Telnet Password: 6a38fc1b6e8b6e6a
+2026-03-31 16:28:23 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 16:28:23 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 16:28:24 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 16:28:24 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 16:28:24 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2026-03-31 16:28:24 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 16:28:24 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 16:28:24 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 16:28:24 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 16:28:24 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 16:28:24 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 78393,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 0.627438,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 8, 28, 24, 728279, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 372011,
+ 'httpcompression/response_count': 1,
+ 'items_per_minute': None,
+ 'log_count/DEBUG': 4,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 8, 28, 24, 100841, tzinfo=datetime.timezone.utc)}
+2026-03-31 16:28:24 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-03-31 16:38:08 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 16:38:08 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 16:38:08 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 16:38:08 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 16:38:08 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 16:38:08 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 16:38:08 [scrapy.extensions.telnet] INFO: Telnet Password: 8392ce09fd59fc8a
+2026-03-31 16:38:08 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 16:38:08 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 16:38:08 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 16:38:08 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 16:38:08 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2026-03-31 16:38:08 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 16:38:08 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 16:38:08 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 16:38:09 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 16:38:09 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 16:38:09 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 77444,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 0.626233,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 8, 38, 9, 405148, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 369390,
+ 'httpcompression/response_count': 1,
+ 'items_per_minute': None,
+ 'log_count/DEBUG': 4,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 8, 38, 8, 778915, tzinfo=datetime.timezone.utc)}
+2026-03-31 16:38:09 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-03-31 16:38:25 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 16:38:25 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 16:38:25 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 16:38:25 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 16:38:25 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 16:38:25 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 16:38:25 [scrapy.extensions.telnet] INFO: Telnet Password: 204d1d5067162864
+2026-03-31 16:38:25 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 16:38:25 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 16:38:26 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 16:38:26 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 16:38:26 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2026-03-31 16:38:26 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 16:38:26 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 16:38:26 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 16:38:26 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 16:38:26 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 16:38:26 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 77536,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 0.561719,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 8, 38, 26, 667119, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 369357,
+ 'httpcompression/response_count': 1,
+ 'items_per_minute': None,
+ 'log_count/DEBUG': 4,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 8, 38, 26, 105400, tzinfo=datetime.timezone.utc)}
+2026-03-31 16:38:26 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-03-31 16:39:46 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 16:39:46 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 16:39:46 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 16:39:46 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 16:39:46 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 16:39:46 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 16:39:46 [scrapy.extensions.telnet] INFO: Telnet Password: 31e1818aef5060e5
+2026-03-31 16:39:46 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 16:39:46 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 16:39:46 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 16:39:46 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 16:39:46 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2026-03-31 16:39:46 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 16:39:46 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 16:39:46 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 16:39:47 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 16:39:47 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 16:39:47 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 78676,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 0.763635,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 8, 39, 47, 363829, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 370532,
+ 'httpcompression/response_count': 1,
+ 'items_per_minute': None,
+ 'log_count/DEBUG': 4,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 8, 39, 46, 600194, tzinfo=datetime.timezone.utc)}
+2026-03-31 16:39:47 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-03-31 16:39:57 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 16:39:57 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 16:39:58 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 16:39:58 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 16:39:58 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 16:39:58 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 16:39:58 [scrapy.extensions.telnet] INFO: Telnet Password: 88b26c898e9ca2ac
+2026-03-31 16:39:58 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 16:39:58 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 16:39:58 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 16:39:58 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 16:39:58 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2026-03-31 16:39:58 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 16:39:58 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 16:39:58 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 16:39:58 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 16:39:59 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 16:39:59 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 79033,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 0.790005,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 8, 39, 59, 43723, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 372999,
+ 'httpcompression/response_count': 1,
+ 'items_per_minute': None,
+ 'log_count/DEBUG': 4,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 8, 39, 58, 253718, tzinfo=datetime.timezone.utc)}
+2026-03-31 16:39:59 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-03-31 16:40:22 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 16:40:22 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 16:40:22 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 16:40:22 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 16:40:22 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 16:40:22 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 16:40:22 [scrapy.extensions.telnet] INFO: Telnet Password: 8c63cb71649bba76
+2026-03-31 16:40:22 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 16:40:22 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 16:40:23 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 16:40:23 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 16:40:23 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2026-03-31 16:40:23 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 16:40:23 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 16:40:23 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 16:40:23 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 16:40:23 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 16:40:23 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 78344,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 0.813846,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 8, 40, 23, 879401, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 371815,
+ 'httpcompression/response_count': 1,
+ 'items_per_minute': None,
+ 'log_count/DEBUG': 4,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 8, 40, 23, 65555, tzinfo=datetime.timezone.utc)}
+2026-03-31 16:40:23 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-03-31 17:02:46 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 17:02:46 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 17:02:46 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 17:02:46 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 17:02:46 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 17:02:46 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 17:02:46 [scrapy.extensions.telnet] INFO: Telnet Password: 36971e50fa02325b
+2026-03-31 17:02:46 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 17:02:46 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 17:02:46 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 17:02:46 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 17:02:46 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2026-03-31 17:02:46 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 17:02:46 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 17:02:46 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 17:02:47 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 17:02:47 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 17:02:47 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 77824,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 0.654871,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 9, 2, 47, 508897, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 372085,
+ 'httpcompression/response_count': 1,
+ 'items_per_minute': None,
+ 'log_count/DEBUG': 4,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 9, 2, 46, 854026, tzinfo=datetime.timezone.utc)}
+2026-03-31 17:02:47 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-03-31 17:08:10 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 17:08:10 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 17:08:10 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 17:08:10 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 17:08:10 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 17:08:10 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 17:08:10 [scrapy.extensions.telnet] INFO: Telnet Password: a2bdcf747d1e2a88
+2026-03-31 17:08:10 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 17:08:10 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 17:08:12 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 17:08:12 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 17:08:12 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2026-03-31 17:08:12 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 17:08:12 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 17:08:12 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 17:08:13 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 17:08:13 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 17:08:13 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 78182,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 0.960112,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 9, 8, 13, 679633, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 373059,
+ 'httpcompression/response_count': 1,
+ 'items_per_minute': None,
+ 'log_count/DEBUG': 4,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 9, 8, 12, 719521, tzinfo=datetime.timezone.utc)}
+2026-03-31 17:08:13 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-03-31 17:11:11 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 17:11:11 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 17:11:11 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 17:11:11 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 17:11:11 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 17:11:11 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 17:11:11 [scrapy.extensions.telnet] INFO: Telnet Password: 38fc789ae6095888
+2026-03-31 17:11:11 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 17:11:11 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 17:11:11 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 17:11:11 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 17:11:11 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2026-03-31 17:11:11 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 17:11:11 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 17:11:11 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 17:11:12 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 17:11:12 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 17:11:12 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 77537,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 1.112368,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 9, 11, 12, 625423, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 370070,
+ 'httpcompression/response_count': 1,
+ 'items_per_minute': 0.0,
+ 'log_count/DEBUG': 4,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': 60.0,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 9, 11, 11, 513055, tzinfo=datetime.timezone.utc)}
+2026-03-31 17:11:12 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-03-31 17:11:25 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 17:11:25 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 17:11:25 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 17:11:25 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 17:11:25 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 17:11:25 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 17:11:25 [scrapy.extensions.telnet] INFO: Telnet Password: b85bc76217ff812e
+2026-03-31 17:11:25 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 17:11:25 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 17:11:26 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 17:11:26 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 17:11:26 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2026-03-31 17:11:26 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 17:11:26 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 17:11:26 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 17:11:26 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 17:11:26 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 17:11:26 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 78506,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 0.612045,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 9, 11, 26, 674404, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 371766,
+ 'httpcompression/response_count': 1,
+ 'items_per_minute': None,
+ 'log_count/DEBUG': 4,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 9, 11, 26, 62359, tzinfo=datetime.timezone.utc)}
+2026-03-31 17:11:26 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-03-31 17:12:38 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 17:12:38 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 17:12:38 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 17:12:38 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 17:12:38 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 17:12:38 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 17:12:38 [scrapy.extensions.telnet] INFO: Telnet Password: 732de8e13b542c72
+2026-03-31 17:12:38 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 17:12:38 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 17:12:38 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 17:12:38 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 17:12:38 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2026-03-31 17:12:38 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 17:12:38 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 17:12:38 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 17:12:40 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 17:12:40 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 17:12:40 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 78458,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 2.310771,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 9, 12, 40, 981118, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 369620,
+ 'httpcompression/response_count': 1,
+ 'items_per_minute': 0.0,
+ 'log_count/DEBUG': 4,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': 30.0,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 9, 12, 38, 670347, tzinfo=datetime.timezone.utc)}
+2026-03-31 17:12:40 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-03-31 17:13:22 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 17:13:22 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 17:13:22 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 17:13:22 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 17:13:22 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 17:13:22 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 17:13:22 [scrapy.extensions.telnet] INFO: Telnet Password: 385d382b11cac0d6
+2026-03-31 17:13:22 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 17:13:22 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 17:13:22 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 17:13:22 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 17:13:22 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2026-03-31 17:13:22 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 17:13:22 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 17:13:22 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 17:13:23 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 17:13:23 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 17:13:23 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 78491,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 0.870999,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 9, 13, 23, 458107, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 371825,
+ 'httpcompression/response_count': 1,
+ 'items_per_minute': None,
+ 'log_count/DEBUG': 4,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 9, 13, 22, 587108, tzinfo=datetime.timezone.utc)}
+2026-03-31 17:13:23 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-03-31 17:15:44 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 17:15:44 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 17:15:44 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 17:15:44 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 17:15:44 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 17:15:44 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 17:15:44 [scrapy.extensions.telnet] INFO: Telnet Password: d3bcc9016c69215d
+2026-03-31 17:15:44 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 17:15:44 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 17:15:45 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 17:15:45 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 17:15:45 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2026-03-31 17:15:45 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 17:15:45 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 17:15:45 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 17:15:46 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 17:15:46 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 17:15:46 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 78476,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 1.020626,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 9, 15, 46, 156843, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 371359,
+ 'httpcompression/response_count': 1,
+ 'items_per_minute': 0.0,
+ 'log_count/DEBUG': 4,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': 60.0,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 9, 15, 45, 136217, tzinfo=datetime.timezone.utc)}
+2026-03-31 17:15:46 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-03-31 17:17:30 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 17:17:30 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 17:17:30 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 17:17:30 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 17:17:30 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 17:17:30 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 17:17:30 [scrapy.extensions.telnet] INFO: Telnet Password: 5deb467323620240
+2026-03-31 17:17:30 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 17:17:30 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 17:17:30 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 17:17:30 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 17:17:30 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2026-03-31 17:17:30 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 17:17:30 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 17:17:30 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 17:17:31 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 17:17:31 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 17:17:31 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 78410,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 0.610546,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 9, 17, 31, 463626, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 372098,
+ 'httpcompression/response_count': 1,
+ 'items_per_minute': None,
+ 'log_count/DEBUG': 4,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 9, 17, 30, 853080, tzinfo=datetime.timezone.utc)}
+2026-03-31 17:17:31 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-03-31 17:19:22 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 17:19:22 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 17:19:22 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 17:19:22 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 17:19:22 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 17:19:22 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 17:19:22 [scrapy.extensions.telnet] INFO: Telnet Password: a1046fe61ee908ac
+2026-03-31 17:19:22 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 17:19:22 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 17:19:22 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 17:19:22 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 17:19:22 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2026-03-31 17:19:22 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 17:19:22 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 17:19:22 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 17:19:23 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 17:19:23 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 17:19:23 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 78053,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 0.899036,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 9, 19, 23, 858844, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 373198,
+ 'httpcompression/response_count': 1,
+ 'items_per_minute': None,
+ 'log_count/DEBUG': 4,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 9, 19, 22, 959808, tzinfo=datetime.timezone.utc)}
+2026-03-31 17:19:23 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-03-31 17:40:57 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 17:40:57 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 17:40:57 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 17:40:57 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 17:40:57 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 17:40:57 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 17:40:57 [scrapy.extensions.telnet] INFO: Telnet Password: 40e11c574c02c0d8
+2026-03-31 17:40:57 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 17:40:57 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 17:40:58 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 17:40:58 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 17:40:58 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2026-03-31 17:40:58 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 17:40:58 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 17:40:58 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 17:40:58 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 17:40:58 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 17:40:58 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 79227,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 0.57714,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 9, 40, 58, 988083, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 371758,
+ 'httpcompression/response_count': 1,
+ 'items_per_minute': None,
+ 'log_count/DEBUG': 4,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 9, 40, 58, 410943, tzinfo=datetime.timezone.utc)}
+2026-03-31 17:40:58 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-03-31 17:41:15 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 17:41:15 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 17:41:15 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 17:41:15 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 17:41:15 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 17:41:15 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 17:41:15 [scrapy.extensions.telnet] INFO: Telnet Password: 9bc9984a9f22785a
+2026-03-31 17:41:15 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 17:41:15 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 17:41:15 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 17:41:15 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 17:41:15 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2026-03-31 17:41:15 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 17:41:15 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 17:41:15 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 17:41:16 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 17:41:16 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 17:41:16 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 78552,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 0.563663,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 9, 41, 16, 209718, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 372387,
+ 'httpcompression/response_count': 1,
+ 'items_per_minute': None,
+ 'log_count/DEBUG': 4,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 9, 41, 15, 646055, tzinfo=datetime.timezone.utc)}
+2026-03-31 17:41:16 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-03-31 17:45:37 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 17:45:37 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 17:45:37 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 17:45:37 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 17:45:37 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 17:45:37 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 17:45:37 [scrapy.extensions.telnet] INFO: Telnet Password: d25054b5b15bef55
+2026-03-31 17:45:37 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 17:45:37 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 17:45:38 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 17:45:38 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 17:45:38 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2026-03-31 17:45:38 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 17:45:38 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 17:45:38 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 17:45:38 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 17:45:38 [scrapy.core.scraper] ERROR: Spider error processing <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+Traceback (most recent call last):
+  File "D:\anaconda3\Lib\site-packages\scrapy\core\scraper.py", line 194, in _scrape
+    output = await maybe_deferred_to_future(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda3\Lib\site-packages\twisted\internet\defer.py", line 1253, in adapt
+    extracted: _SelfResultT | Failure = result.result()
+                                        ^^^^^^^^^^^^^^^
+  File "D:\anaconda3\Lib\site-packages\scrapy\core\scraper.py", line 248, in call_spider_async
+    output = callback(result, **result.request.cb_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda3\Lib\site-packages\scrapy\spiders\__init__.py", line 157, in _parse
+    return self.parse(response, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\PythonProject\ZhilianSpider\ZhilianSpider\spiders\zhilian.py", line 24, in parse
+    job_tag = ' | '.join([tag.strip() for tag in job_tags.split('|') if tag.strip()])
+                                                 ^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'split'
+2026-03-31 17:45:38 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 17:45:38 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 78281,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 0.745187,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 9, 45, 38, 800165, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 371409,
+ 'httpcompression/response_count': 1,
+ 'items_per_minute': None,
+ 'log_count/DEBUG': 4,
+ 'log_count/ERROR': 1,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'spider_exceptions/AttributeError': 1,
+ 'spider_exceptions/count': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 9, 45, 38, 54978, tzinfo=datetime.timezone.utc)}
+2026-03-31 17:45:38 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-03-31 17:46:08 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 17:46:08 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 17:46:08 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 17:46:08 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 17:46:08 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 17:46:08 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 17:46:08 [scrapy.extensions.telnet] INFO: Telnet Password: f5112fd2ad0ecdd4
+2026-03-31 17:46:08 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 17:46:08 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 17:46:08 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 17:46:08 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 17:46:08 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2026-03-31 17:46:08 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 17:46:08 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 17:46:08 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 17:46:09 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 17:46:09 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 17:46:09 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 79161,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 0.667172,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 9, 46, 9, 554386, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 371984,
+ 'httpcompression/response_count': 1,
+ 'items_per_minute': None,
+ 'log_count/DEBUG': 4,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 9, 46, 8, 887214, tzinfo=datetime.timezone.utc)}
+2026-03-31 17:46:09 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-03-31 17:47:32 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 17:47:33 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 17:47:33 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 17:47:33 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 17:47:33 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 17:47:33 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 17:47:33 [scrapy.extensions.telnet] INFO: Telnet Password: 7853ee44536456fe
+2026-03-31 17:47:33 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 17:47:33 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 17:47:33 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 17:47:33 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 17:47:33 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2026-03-31 17:47:33 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 17:47:33 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 17:47:33 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 17:47:33 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 17:47:33 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 17:47:33 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 78490,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 0.649945,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 9, 47, 33, 997349, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 372713,
+ 'httpcompression/response_count': 1,
+ 'items_per_minute': None,
+ 'log_count/DEBUG': 4,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 9, 47, 33, 347404, tzinfo=datetime.timezone.utc)}
+2026-03-31 17:47:33 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-03-31 17:48:23 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 17:48:23 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 17:48:23 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 17:48:23 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 17:48:23 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 17:48:23 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 17:48:23 [scrapy.extensions.telnet] INFO: Telnet Password: 7bc3873ca79773c8
+2026-03-31 17:48:23 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 17:48:23 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 17:48:23 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 17:48:23 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 17:48:23 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2026-03-31 17:48:23 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 17:48:23 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 17:48:23 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 17:48:24 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 17:48:24 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 17:48:24 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 79116,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 0.598429,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 9, 48, 24, 139488, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 372646,
+ 'httpcompression/response_count': 1,
+ 'items_per_minute': None,
+ 'log_count/DEBUG': 4,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 9, 48, 23, 541059, tzinfo=datetime.timezone.utc)}
+2026-03-31 17:48:24 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-03-31 18:23:05 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 18:23:05 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 18:23:05 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 18:23:05 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 18:23:05 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 18:23:05 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 18:23:05 [scrapy.extensions.telnet] INFO: Telnet Password: 7266e03dd34cec4f
+2026-03-31 18:23:05 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 18:23:05 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 18:23:05 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 18:23:05 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 18:23:05 [scrapy.middleware] INFO: Enabled item pipelines:
+['ZhilianSpider.pipelines.ZhilianspiderPipeline']
+2026-03-31 18:23:05 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 18:23:05 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 18:23:05 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 18:23:06 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 18:23:06 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          经验不限\n        ',
+ 'job_location': '广州·海珠·琶洲',
+ 'job_name': 'python后端实习生',
+ 'job_salary': '\n          150-160元/天\n        ',
+ 'job_tags': ['Django', 'MySQL']}
+2026-03-31 18:23:06 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          经验不限\n        ',
+ 'job_location': '广州·南沙·南沙',
+ 'job_name': 'python爬虫工程师+五险一金',
+ 'job_salary': '\n          1.3-1.5万\n        ',
+ 'job_tags': ['Python', '爬虫开发', '爬虫算法设计', '爬虫性能优化', 'SQL', 'GO']}
+2026-03-31 18:23:06 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          大专\n        ',
+ 'job_experience': '\n          5-10年\n        ',
+ 'job_location': '广州·番禺·化龙',
+ 'job_name': 'python 开发工程师',
+ 'job_salary': '\n          1-1.2万\n        ',
+ 'job_tags': []}
+2026-03-31 18:23:06 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          大专\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·海珠·琶洲',
+ 'job_name': 'Python工程师',
+ 'job_salary': '\n          7000-9000元\n        ',
+ 'job_tags': ['Django', 'FASTAPI']}
+2026-03-31 18:23:06 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·白云·松洲',
+ 'job_name': 'Java/python/C /C++开发工程师/测试工程师',
+ 'job_salary': '\n          1.5-2万\n        ',
+ 'job_tags': ['自动化测试', '系统测试', '软件测试']}
+2026-03-31 18:23:06 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          3-5年\n        ',
+ 'job_location': '广州·天河·林和',
+ 'job_name': 'python爬虫工程师（社媒）',
+ 'job_salary': '\n          2-2.8万\n        ',
+ 'job_tags': ['Python', '反爬虫', '数据采集', '数据清洗', '数据挖掘', '社媒爬虫经验']}
+2026-03-31 18:23:06 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          大专\n        ',
+ 'job_experience': '\n          3-5年\n        ',
+ 'job_location': '广州·番禺·化龙',
+ 'job_name': 'Python开发工程师',
+ 'job_salary': '\n          1-1.2万\n        ',
+ 'job_tags': ['PyQt', 'MySQL', 'Python']}
+2026-03-31 18:23:06 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          经验不限\n        ',
+ 'job_location': '广州·白云·松洲',
+ 'job_name': '软件开发测试前后端 接受应届生无经验 C/C++/JAVA/Python/GO均可',
+ 'job_salary': '\n          1.4-2.8万·14薪\n        ',
+ 'job_tags': ['Java', 'C++', 'C', 'PyQt', 'MySQL', 'PostgreSQL', 'SQLServer']}
+2026-03-31 18:23:06 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          3-5年\n        ',
+ 'job_location': '广州·黄埔·联和',
+ 'job_name': 'Python开发工程师',
+ 'job_salary': '\n          1-2万\n        ',
+ 'job_tags': ['Pandas', 'GIT', '数据结构', 'Sql']}
+2026-03-31 18:23:06 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          3-5年\n        ',
+ 'job_location': '广州·黄埔·联和',
+ 'job_name': 'python后端开发工程师',
+ 'job_salary': '\n          1.3-2.2万\n        ',
+ 'job_tags': ['Sql', 'Django', 'Flask']}
+2026-03-31 18:23:06 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          经验不限\n        ',
+ 'job_location': '广州·白云·松洲',
+ 'job_name': 'Java/C++/python/c/算法岗位',
+ 'job_salary': '\n          1.5-3万\n        ',
+ 'job_tags': []}
+2026-03-31 18:23:06 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          经验不限\n        ',
+ 'job_location': '广州·海珠·琶洲',
+ 'job_name': 'python开发',
+ 'job_salary': '\n          100-120元/天\n        ',
+ 'job_tags': ['Python']}
+2026-03-31 18:23:06 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          3-5年\n        ',
+ 'job_location': '广州·天河·冼村',
+ 'job_name': 'python后端开发工程师',
+ 'job_salary': '\n          1.2-1.5万·13薪\n        ',
+ 'job_tags': ['MySQL']}
+2026-03-31 18:23:06 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          经验不限\n        ',
+ 'job_location': '广州·白云·松洲',
+ 'job_name': 'C/C++/Java/Python/JS软件开发/算法/数据',
+ 'job_salary': '\n          1.7-3万·15薪\n        ',
+ 'job_tags': ['Java', 'Python', 'C语言']}
+2026-03-31 18:23:06 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·番禺·南村',
+ 'job_name': 'python自动化测试工程师',
+ 'job_salary': '\n          1.2-1.8万\n        ',
+ 'job_tags': []}
+2026-03-31 18:23:06 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          3-5年\n        ',
+ 'job_location': '广州·天河·猎德',
+ 'job_name': 'python后端开发工程师',
+ 'job_salary': '\n          1.2-1.5万·13薪\n        ',
+ 'job_tags': ['Flask', 'Python', 'FASTAPI WEB', 'Redis', 'Docker', 'K8s']}
+2026-03-31 18:23:06 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          经验不限\n        ',
+ 'job_location': '广州·白云·松洲',
+ 'job_name': 'JAVA/C/C++/Python/go/web开发工程师 全国岗14薪，全额社保公积金 应届生/考研/考公失败可投',
+ 'job_salary': '\n          1.5-3万·14薪\n        ',
+ 'job_tags': ['JavaScript', 'Python', 'C++', 'Spring', 'MySQL']}
+2026-03-31 18:23:06 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          3-5年\n        ',
+ 'job_location': '广州·黄埔·联和',
+ 'job_name': 'Python开发工程师',
+ 'job_salary': '\n          1.3-2万\n        ',
+ 'job_tags': []}
+2026-03-31 18:23:06 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          5-10年\n        ',
+ 'job_location': '广州·天河·凤凰',
+ 'job_name': 'python爬虫工程师',
+ 'job_salary': '\n          8000-16000元\n        ',
+ 'job_tags': ['Python',
+              'GO',
+              '反爬虫',
+              '爬虫开发',
+              '数据采集',
+              '数据清洗',
+              '分布式爬虫',
+              'Scrapy',
+              'requests',
+              'Django']}
+2026-03-31 18:23:06 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          经验不限\n        ',
+ 'job_location': '广州·白云·松洲',
+ 'job_name': '软件开发工程师（Java、Python、C++），应届生亦可培养。',
+ 'job_salary': '\n          1.5-3万·14薪\n        ',
+ 'job_tags': ['JavaScript', 'Python', 'C++', 'Spring', 'MySQL']}
+2026-03-31 18:23:06 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 18:23:06 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 78465,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 0.638152,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 10, 23, 6, 627069, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 372572,
+ 'httpcompression/response_count': 1,
+ 'item_scraped_count': 20,
+ 'items_per_minute': None,
+ 'log_count/DEBUG': 24,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 10, 23, 5, 988917, tzinfo=datetime.timezone.utc)}
+2026-03-31 18:23:06 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-03-31 18:24:11 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-03-31 18:24:11 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-03-31 18:24:11 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-03-31 18:24:11 [asyncio] DEBUG: Using selector: SelectSelector
+2026-03-31 18:24:11 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-03-31 18:24:11 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-03-31 18:24:11 [scrapy.extensions.telnet] INFO: Telnet Password: 9edd7a1c7458df46
+2026-03-31 18:24:11 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-03-31 18:24:11 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-03-31 18:24:11 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-03-31 18:24:11 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-03-31 18:24:11 [scrapy.middleware] INFO: Enabled item pipelines:
+['ZhilianSpider.pipelines.ZhilianspiderPipeline']
+2026-03-31 18:24:11 [scrapy.core.engine] INFO: Spider opened
+2026-03-31 18:24:11 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-03-31 18:24:11 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-03-31 18:24:12 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-03-31 18:24:12 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          经验不限\n        ',
+ 'job_location': '广州·南沙·南沙',
+ 'job_name': 'python爬虫工程师+五险一金',
+ 'job_salary': '\n          1.3-1.5万\n        ',
+ 'job_tags': ['Python', '爬虫开发', '爬虫算法设计', '爬虫性能优化', 'SQL', 'GO']}
+2026-03-31 18:24:12 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          经验不限\n        ',
+ 'job_location': '广州·海珠·琶洲',
+ 'job_name': 'python后端实习生',
+ 'job_salary': '\n          150-160元/天\n        ',
+ 'job_tags': ['Django', 'MySQL']}
+2026-03-31 18:24:12 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          大专\n        ',
+ 'job_experience': '\n          5-10年\n        ',
+ 'job_location': '广州·番禺·化龙',
+ 'job_name': 'python 开发工程师',
+ 'job_salary': '\n          1-1.2万\n        ',
+ 'job_tags': []}
+2026-03-31 18:24:12 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          大专\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·海珠·琶洲',
+ 'job_name': 'Python工程师',
+ 'job_salary': '\n          7000-9000元\n        ',
+ 'job_tags': ['Django', 'FASTAPI']}
+2026-03-31 18:24:12 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·白云·松洲',
+ 'job_name': 'Java/python/C /C++开发工程师/测试工程师',
+ 'job_salary': '\n          1.5-2万\n        ',
+ 'job_tags': ['自动化测试', '系统测试', '软件测试']}
+2026-03-31 18:24:12 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          3-5年\n        ',
+ 'job_location': '广州·天河·林和',
+ 'job_name': 'python爬虫工程师（社媒）',
+ 'job_salary': '\n          2-2.8万\n        ',
+ 'job_tags': ['Python', '反爬虫', '数据采集', '数据清洗', '数据挖掘', '社媒爬虫经验']}
+2026-03-31 18:24:12 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          3-5年\n        ',
+ 'job_location': '广州·黄埔·联和',
+ 'job_name': 'Python开发工程师',
+ 'job_salary': '\n          1-2万\n        ',
+ 'job_tags': ['Pandas', 'GIT', '数据结构', 'Sql']}
+2026-03-31 18:24:12 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          经验不限\n        ',
+ 'job_location': '广州·白云·松洲',
+ 'job_name': '软件开发测试前后端 接受应届生无经验 C/C++/JAVA/Python/GO均可',
+ 'job_salary': '\n          1.4-2.8万·14薪\n        ',
+ 'job_tags': ['Java', 'C++', 'C', 'PyQt', 'MySQL', 'PostgreSQL', 'SQLServer']}
+2026-03-31 18:24:12 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          大专\n        ',
+ 'job_experience': '\n          3-5年\n        ',
+ 'job_location': '广州·番禺·化龙',
+ 'job_name': 'Python开发工程师',
+ 'job_salary': '\n          1-1.2万\n        ',
+ 'job_tags': ['PyQt', 'MySQL', 'Python']}
+2026-03-31 18:24:12 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          3-5年\n        ',
+ 'job_location': '广州·黄埔·联和',
+ 'job_name': 'python后端开发工程师',
+ 'job_salary': '\n          1.3-2.2万\n        ',
+ 'job_tags': ['Sql', 'Django', 'Flask']}
+2026-03-31 18:24:12 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          经验不限\n        ',
+ 'job_location': '广州·白云·松洲',
+ 'job_name': 'Java/C++/python/c/算法岗位',
+ 'job_salary': '\n          1.5-3万\n        ',
+ 'job_tags': []}
+2026-03-31 18:24:12 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          经验不限\n        ',
+ 'job_location': '广州·海珠·琶洲',
+ 'job_name': 'python开发',
+ 'job_salary': '\n          100-120元/天\n        ',
+ 'job_tags': ['Python']}
+2026-03-31 18:24:12 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          3-5年\n        ',
+ 'job_location': '广州·天河·冼村',
+ 'job_name': 'python后端开发工程师',
+ 'job_salary': '\n          1.2-1.5万·13薪\n        ',
+ 'job_tags': ['MySQL']}
+2026-03-31 18:24:12 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          经验不限\n        ',
+ 'job_location': '广州·白云·松洲',
+ 'job_name': '软件开发工程师（Java、Python、C++），应届生亦可培养。',
+ 'job_salary': '\n          1.5-3万·14薪\n        ',
+ 'job_tags': ['JavaScript', 'Python', 'C++', 'Spring', 'MySQL']}
+2026-03-31 18:24:12 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·番禺·南村',
+ 'job_name': 'python自动化测试工程师',
+ 'job_salary': '\n          1.2-1.8万\n        ',
+ 'job_tags': []}
+2026-03-31 18:24:12 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          3-5年\n        ',
+ 'job_location': '广州·天河·猎德',
+ 'job_name': 'python后端开发工程师',
+ 'job_salary': '\n          1.2-1.5万·13薪\n        ',
+ 'job_tags': ['Flask', 'Python', 'FASTAPI WEB', 'Redis', 'Docker', 'K8s']}
+2026-03-31 18:24:12 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          经验不限\n        ',
+ 'job_location': '广州·白云·松洲',
+ 'job_name': '软件开发工程师(C/C++/ Java/Python)',
+ 'job_salary': '\n          2-2.8万·16薪\n        ',
+ 'job_tags': ['C语言', 'Java', 'Python']}
+2026-03-31 18:24:12 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          3-5年\n        ',
+ 'job_location': '广州·黄埔·联和',
+ 'job_name': 'Python开发工程师',
+ 'job_salary': '\n          1.3-2万\n        ',
+ 'job_tags': []}
+2026-03-31 18:24:12 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          5-10年\n        ',
+ 'job_location': '广州·天河·凤凰',
+ 'job_name': 'python爬虫工程师',
+ 'job_salary': '\n          8000-16000元\n        ',
+ 'job_tags': ['Python',
+              'GO',
+              '反爬虫',
+              '爬虫开发',
+              '数据采集',
+              '数据清洗',
+              '分布式爬虫',
+              'Scrapy',
+              'requests',
+              'Django']}
+2026-03-31 18:24:12 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          经验不限\n        ',
+ 'job_location': '广州·白云·松洲',
+ 'job_name': 'C/C++/Java/Python/JS软件开发/算法/数据',
+ 'job_salary': '\n          1.7-3万·15薪\n        ',
+ 'job_tags': ['Java', 'Python', 'C语言']}
+2026-03-31 18:24:12 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-03-31 18:24:12 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 77757,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 0.630184,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 10, 24, 12, 244725, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 369119,
+ 'httpcompression/response_count': 1,
+ 'item_scraped_count': 20,
+ 'items_per_minute': None,
+ 'log_count/DEBUG': 24,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 10, 24, 11, 614541, tzinfo=datetime.timezone.utc)}
+2026-03-31 18:24:12 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-04-01 00:11:26 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-04-01 00:11:26 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-04-01 00:11:26 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-04-01 00:11:27 [asyncio] DEBUG: Using selector: SelectSelector
+2026-04-01 00:11:27 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-04-01 00:11:27 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-04-01 00:11:27 [scrapy.extensions.telnet] INFO: Telnet Password: b0303fde600d3879
+2026-04-01 00:11:27 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-04-01 00:11:27 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-04-01 00:11:29 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-04-01 00:11:29 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-04-01 00:11:29 [scrapy.middleware] INFO: Enabled item pipelines:
+['ZhilianSpider.pipelines.ZhilianspiderPipeline']
+2026-04-01 00:11:29 [scrapy.core.engine] INFO: Spider opened
+2026-04-01 00:11:29 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-04-01 00:11:29 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-04-01 00:11:30 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-04-01 00:11:30 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          3-5年\n        ',
+ 'job_location': '广州·天河·冼村',
+ 'job_name': '大数据工程师',
+ 'job_salary': '\n          1.4-2.2万\n        ',
+ 'job_tags': ['数据挖掘', '数据仓库', '数据库开发', 'Hadoop', 'Sql']}
+2026-04-01 00:11:30 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          硕士\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·海珠·琶洲',
+ 'job_name': '软件开发工程师',
+ 'job_salary': '\n          1-1.8万\n        ',
+ 'job_tags': ['Python', 'C#']}
+2026-04-01 00:11:30 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          5-10年\n        ',
+ 'job_location': '广州·荔湾·中南',
+ 'job_name': '机器人软件工程师',
+ 'job_salary': '\n          2.6-4万·13薪\n        ',
+ 'job_tags': ['C/C++', 'Python', '工业机器人', '运动规划', '运动控制算法', 'linux']}
+2026-04-01 00:11:30 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          经验不限\n        ',
+ 'job_location': '广州·黄埔·云埔',
+ 'job_name': '测试实习生',
+ 'job_salary': '\n          150-170元/天\n        ',
+ 'job_tags': ['功能测试', '系统测试', '自动化测试', 'Python']}
+2026-04-01 00:11:30 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·白云·三元里',
+ 'job_name': '系统管理员',
+ 'job_salary': '\n          8000-10000元\n        ',
+ 'job_tags': ['Python', 'Shell', 'SQL', '音视频编解码', '搜索引擎技术']}
+2026-04-01 00:11:30 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          学历不限\n        ',
+ 'job_experience': '\n          经验不限\n        ',
+ 'job_location': '广州·越秀·黄花岗',
+ 'job_name': '财务信息化实习生',
+ 'job_salary': '\n          100-120元/天\n        ',
+ 'job_tags': ['金蝶EAS', 'BI', 'VBA', 'RPA', 'Python']}
+2026-04-01 00:11:30 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·黄埔·云埔',
+ 'job_name': '数据分析专员（研发方向）',
+ 'job_salary': '\n          8000-10000元·13薪\n        ',
+ 'job_tags': ['数据分析', 'Sql', 'Python', 'SPSS', '理工科专业', '研发效能分析', '研发方向']}
+2026-04-01 00:11:30 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          3-5年\n        ',
+ 'job_location': '广州·天河·林和',
+ 'job_name': '数据库运维工程师（MySQL/Doris 方向）',
+ 'job_salary': '\n          1.2-1.6万·13薪\n        ',
+ 'job_tags': ['Python', 'Shell', 'SQL', 'DORIS', 'Linux', 'MySQL']}
+2026-04-01 00:11:30 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·海珠·赤岗',
+ 'job_name': '开发人员',
+ 'job_salary': '\n          7000-10000元\n        ',
+ 'job_tags': ['JavaScript',
+              'Python',
+              'C++',
+              'Spring',
+              'Mybatis',
+              'MySQL',
+              'Oracle',
+              'SQLServer']}
+2026-04-01 00:11:30 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          5-10年\n        ',
+ 'job_location': '广州·黄埔·龙湖',
+ 'job_name': 'IT总监AI研究院院长',
+ 'job_salary': '\n          1.5-3万\n        ',
+ 'job_tags': ['Java', 'Python', 'SQL']}
+2026-04-01 00:11:30 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-04-01 00:11:30 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 52810,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 0.928718,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 16, 11, 30, 374736, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 214023,
+ 'httpcompression/response_count': 1,
+ 'item_scraped_count': 10,
+ 'items_per_minute': None,
+ 'log_count/DEBUG': 14,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 16, 11, 29, 446018, tzinfo=datetime.timezone.utc)}
+2026-04-01 00:11:30 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-04-01 00:21:26 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-04-01 00:21:26 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-04-01 00:21:26 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-04-01 00:21:26 [asyncio] DEBUG: Using selector: SelectSelector
+2026-04-01 00:21:26 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-04-01 00:21:26 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-04-01 00:21:26 [scrapy.extensions.telnet] INFO: Telnet Password: 380ad702a2d2d4ad
+2026-04-01 00:21:26 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-04-01 00:21:26 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-04-01 00:21:27 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-04-01 00:21:27 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-04-01 00:21:27 [scrapy.middleware] INFO: Enabled item pipelines:
+['ZhilianSpider.pipelines.ZhilianspiderPipeline']
+2026-04-01 00:21:27 [scrapy.core.engine] INFO: Spider opened
+2026-04-01 00:21:27 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-04-01 00:21:27 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-04-01 00:21:27 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-04-01 00:21:27 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/CZL1360239460.htm',
+ 'company_name': '\n          广东九悦科技有限公司\n        ',
+ 'company_staff_name': '\n          吴春艳·人事主管\n        ',
+ 'company_tag': '民营 | 20-99人 | 人工智能',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          5-10年\n        ',
+ 'job_location': '广州·黄埔·龙湖',
+ 'job_name': 'IT总监AI研究院院长',
+ 'job_salary': '\n          1.5-3万\n        ',
+ 'job_tags': ['Java', 'Python', 'SQL']}
+2026-04-01 00:21:27 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/CZ698074620.htm',
+ 'company_name': '\n          金碧物业\n        ',
+ 'company_staff_name': '\n          言丽娜·人事经理\n        ',
+ 'company_tag': '上市公司 | 10000人以上 | 物业管理 | \n          优选雇主\n        ',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          5-10年\n        ',
+ 'job_location': '广州·黄埔·龙湖',
+ 'job_name': 'IT总监AI研究院院长',
+ 'job_salary': '\n          1.5-3万\n        ',
+ 'job_tags': ['Java', 'Python', 'SQL']}
+2026-04-01 00:21:27 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/CZL1441954410.htm',
+ 'company_name': '\n          广东粤桨产业科技有限公司\n        ',
+ 'company_staff_name': '\n          卜女士·HRM\n        ',
+ 'company_tag': '民营 | 20-99人 | 人工智能',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          5-10年\n        ',
+ 'job_location': '广州·黄埔·龙湖',
+ 'job_name': 'IT总监AI研究院院长',
+ 'job_salary': '\n          1.5-3万\n        ',
+ 'job_tags': ['Java', 'Python', 'SQL']}
+2026-04-01 00:21:27 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/CZL1390972590.htm',
+ 'company_name': '\n          广州市汇英科技有限公司\n        ',
+ 'company_staff_name': '\n          莫国龙·人事经理\n        ',
+ 'company_tag': '民营 | 100-299人 | 汽车零部件',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          5-10年\n        ',
+ 'job_location': '广州·黄埔·龙湖',
+ 'job_name': 'IT总监AI研究院院长',
+ 'job_salary': '\n          1.5-3万\n        ',
+ 'job_tags': ['Java', 'Python', 'SQL']}
+2026-04-01 00:21:27 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/CC435885233.htm',
+ 'company_name': '\n          广州山河智能机器股份有限公司\n        ',
+ 'company_staff_name': '\n          柏先生·招聘专员\n        ',
+ 'company_tag': '合资 | 100-299人 | 专用设备制造',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          5-10年\n        ',
+ 'job_location': '广州·黄埔·龙湖',
+ 'job_name': 'IT总监AI研究院院长',
+ 'job_salary': '\n          1.5-3万\n        ',
+ 'job_tags': ['Java', 'Python', 'SQL']}
+2026-04-01 00:21:27 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/CZ405838330.htm',
+ 'company_name': '\n          广州纳诺科技股份有限公司\n        ',
+ 'company_staff_name': '\n          郑女士·HR\n        ',
+ 'company_tag': '民营 | 300-499人 | 计算机软件 | \n          已上市\n        ',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          5-10年\n        ',
+ 'job_location': '广州·黄埔·龙湖',
+ 'job_name': 'IT总监AI研究院院长',
+ 'job_salary': '\n          1.5-3万\n        ',
+ 'job_tags': ['Java', 'Python', 'SQL']}
+2026-04-01 00:21:27 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/CZ291031320.htm',
+ 'company_name': '\n          广州尚航信息科技股份有限公司\n        ',
+ 'company_staff_name': '\n          李女士·招聘经理\n        ',
+ 'company_tag': '上市公司 | 100-299人 | 运营商/增值服务 | \n          D轮及以上\n        ',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          5-10年\n        ',
+ 'job_location': '广州·黄埔·龙湖',
+ 'job_name': 'IT总监AI研究院院长',
+ 'job_salary': '\n          1.5-3万\n        ',
+ 'job_tags': ['Java', 'Python', 'SQL']}
+2026-04-01 00:21:27 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/CZL1500923860.htm',
+ 'company_name': '\n          江西智诚达生物科技有限公司\n        ',
+ 'company_staff_name': '\n          李志鹏·人事经理\n        ',
+ 'company_tag': '100-299人 | 生物工程',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          5-10年\n        ',
+ 'job_location': '广州·黄埔·龙湖',
+ 'job_name': 'IT总监AI研究院院长',
+ 'job_salary': '\n          1.5-3万\n        ',
+ 'job_tags': ['Java', 'Python', 'SQL']}
+2026-04-01 00:21:27 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/%E5%B9%BF%E5%B7%9E%E5%A4%A9%E8%B5%90%E9%AB%98%E6%96%B0%E6%9D%90%E6%96%99%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8_CC137784469.htm',
+ 'company_name': '\n          天赐材料\n        ',
+ 'company_staff_name': '\n          梁女士·招聘专员\n        ',
+ 'company_tag': '上市公司 | 1000-9999人 | 新能源 | \n          最佳雇主\n        ',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          5-10年\n        ',
+ 'job_location': '广州·黄埔·龙湖',
+ 'job_name': 'IT总监AI研究院院长',
+ 'job_salary': '\n          1.5-3万\n        ',
+ 'job_tags': ['Java', 'Python', 'SQL']}
+2026-04-01 00:21:27 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://zyjob.zhaopin.com/',
+ 'company_name': '\n          卓越教育\n        ',
+ 'company_staff_name': '\n          丁慧婷·人事经理\n        ',
+ 'company_tag': '民营 | 1000-9999人 | 培训/辅导服务 | \n          最佳雇主\n        ',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          5-10年\n        ',
+ 'job_location': '广州·黄埔·龙湖',
+ 'job_name': 'IT总监AI研究院院长',
+ 'job_salary': '\n          1.5-3万\n        ',
+ 'job_tags': ['Java', 'Python', 'SQL']}
+2026-04-01 00:21:27 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/CZ131247800.htm',
+ 'company_name': '\n          威发系统(中国)有限公司\n        ',
+ 'company_staff_name': '\n          冯女士·招聘者\n        ',
+ 'company_tag': '外商独资 | 100-299人 | IT服务',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          5-10年\n        ',
+ 'job_location': '广州·黄埔·龙湖',
+ 'job_name': 'IT总监AI研究院院长',
+ 'job_salary': '\n          1.5-3万\n        ',
+ 'job_tags': ['Java', 'Python', 'SQL']}
+2026-04-01 00:21:27 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/CZ507780220.htm',
+ 'company_name': '\n          浙江翼菲智能科技股份有限公司\n        ',
+ 'company_staff_name': '\n          段建青·人事经理\n        ',
+ 'company_tag': '民营 | 500-999人 | 工业自动化 | \n          D轮及以上\n        ',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          5-10年\n        ',
+ 'job_location': '广州·黄埔·龙湖',
+ 'job_name': 'IT总监AI研究院院长',
+ 'job_salary': '\n          1.5-3万\n        ',
+ 'job_tags': ['Java', 'Python', 'SQL']}
+2026-04-01 00:21:27 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/CZ000573220.htm',
+ 'company_name': '\n          北京三维天地科技股份有限公司\n        ',
+ 'company_staff_name': '\n          韦女士·人事专员\n        ',
+ 'company_tag': '股份制企业 | 1000-9999人 | 计算机软件 | \n          优选雇主\n        ',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          5-10年\n        ',
+ 'job_location': '广州·黄埔·龙湖',
+ 'job_name': 'IT总监AI研究院院长',
+ 'job_salary': '\n          1.5-3万\n        ',
+ 'job_tags': ['Java', 'Python', 'SQL']}
+2026-04-01 00:21:27 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/P9/CC1204/0968/CC120409684.htm',
+ 'company_name': '\n          新讯数字科技(杭州)有限公司北京分公司\n        ',
+ 'company_staff_name': '\n          陈燃·HR\n        ',
+ 'company_tag': '民营 | 1000-9999人 | 运营商/增值服务',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          5-10年\n        ',
+ 'job_location': '广州·黄埔·龙湖',
+ 'job_name': 'IT总监AI研究院院长',
+ 'job_salary': '\n          1.5-3万\n        ',
+ 'job_tags': ['Java', 'Python', 'SQL']}
+2026-04-01 00:21:27 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/CZ507780220.htm',
+ 'company_name': '\n          浙江翼菲智能科技股份有限公司\n        ',
+ 'company_staff_name': '\n          段建青·人事经理\n        ',
+ 'company_tag': '民营 | 500-999人 | 工业自动化 | \n          D轮及以上\n        ',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          5-10年\n        ',
+ 'job_location': '广州·黄埔·龙湖',
+ 'job_name': 'IT总监AI研究院院长',
+ 'job_salary': '\n          1.5-3万\n        ',
+ 'job_tags': ['Java', 'Python', 'SQL']}
+2026-04-01 00:21:27 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/CZ537323020.htm',
+ 'company_name': '\n          万全德众\n        ',
+ 'company_staff_name': '\n          伍女士·人力行政经理\n        ',
+ 'company_tag': '民营 | 1000-9999人 | 医药制造 | \n          已上市\n        ',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          5-10年\n        ',
+ 'job_location': '广州·黄埔·龙湖',
+ 'job_name': 'IT总监AI研究院院长',
+ 'job_salary': '\n          1.5-3万\n        ',
+ 'job_tags': ['Java', 'Python', 'SQL']}
+2026-04-01 00:21:27 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-04-01 00:21:27 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 70478,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 0.526912,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 16, 21, 27, 549430, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 314250,
+ 'httpcompression/response_count': 1,
+ 'item_scraped_count': 16,
+ 'items_per_minute': None,
+ 'log_count/DEBUG': 20,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 16, 21, 27, 22518, tzinfo=datetime.timezone.utc)}
+2026-04-01 00:21:27 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-04-01 00:24:31 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: ZhilianSpider)
+2026-04-01 00:24:31 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.2.1',
+ 'libxml2': '2.10.4',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': None,
+ 'Twisted': '23.10.0',
+ 'Python': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, '
+           '15:03:56) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.0.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '38.0.4',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-04-01 00:24:31 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-04-01 00:24:31 [asyncio] DEBUG: Using selector: SelectSelector
+2026-04-01 00:24:31 [scrapy.utils.log] DEBUG: Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+2026-04-01 00:24:31 [scrapy.utils.log] DEBUG: Using asyncio event loop: asyncio.windows_events._WindowsSelectorEventLoop
+2026-04-01 00:24:31 [scrapy.extensions.telnet] INFO: Telnet Password: 2d379cab530f61a7
+2026-04-01 00:24:31 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-04-01 00:24:31 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'ZhilianSpider',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'spider.log',
+ 'NEWSPIDER_MODULE': 'ZhilianSpider.spiders',
+ 'SPIDER_MODULES': ['ZhilianSpider.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 '
+               'Edg/146.0.0.0'}
+2026-04-01 00:24:31 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-04-01 00:24:31 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-04-01 00:24:31 [scrapy.middleware] INFO: Enabled item pipelines:
+['ZhilianSpider.pipelines.ZhilianspiderPipeline']
+2026-04-01 00:24:31 [scrapy.core.engine] INFO: Spider opened
+2026-04-01 00:24:31 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-04-01 00:24:31 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-04-01 00:24:32 [scrapy.core.engine] DEBUG: Crawled (200) <GET https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1> (referer: None)
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          3-5年\n        ',
+ 'job_location': '广州·天河·冼村',
+ 'job_name': '大数据工程师',
+ 'job_salary': '\n          1.4-2.2万\n        ',
+ 'job_tags': ['数据挖掘', '数据仓库', '数据库开发', 'Hadoop', 'Sql']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          大专\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·白云·永平',
+ 'job_name': '项目开发工程师',
+ 'job_salary': '\n          8000-15000元\n        ',
+ 'job_tags': ['信息化项目', '软件项目', 'MySQL', 'Java', 'Python']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          硕士\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·海珠·琶洲',
+ 'job_name': '软件开发工程师',
+ 'job_salary': '\n          1-1.8万\n        ',
+ 'job_tags': ['Python', 'C#']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          5-10年\n        ',
+ 'job_location': '广州·荔湾·中南',
+ 'job_name': '机器人软件工程师',
+ 'job_salary': '\n          2.6-4万·13薪\n        ',
+ 'job_tags': ['C/C++', 'Python', '工业机器人', '运动规划', '运动控制算法', 'linux']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·番禺·化龙',
+ 'job_name': '车载测试工程师（单元测试）',
+ 'job_salary': '\n          1-1.3万\n        ',
+ 'job_tags': ['单元测试', '白盒测试', '动态测试', '静态测试', 'Python', 'C/C++']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          5-10年\n        ',
+ 'job_location': '广州·黄埔·联和',
+ 'job_name': '技术总监',
+ 'job_salary': '\n          2-4万\n        ',
+ 'job_tags': ['Java', 'Python', 'AI']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·天河·林和',
+ 'job_name': '后端程序员',
+ 'job_salary': '\n          8000-12000元\n        ',
+ 'job_tags': ['JavaScript', 'Python']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          经验不限\n        ',
+ 'job_location': '广州·黄埔·云埔',
+ 'job_name': '测试实习生',
+ 'job_salary': '\n          150-170元/天\n        ',
+ 'job_tags': ['功能测试', '系统测试', '自动化测试', 'Python']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·白云·三元里',
+ 'job_name': '系统管理员',
+ 'job_salary': '\n          8000-10000元\n        ',
+ 'job_tags': ['Python', 'Shell', 'SQL', '音视频编解码', '搜索引擎技术']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          学历不限\n        ',
+ 'job_experience': '\n          经验不限\n        ',
+ 'job_location': '广州·越秀·黄花岗',
+ 'job_name': '财务信息化实习生',
+ 'job_salary': '\n          100-120元/天\n        ',
+ 'job_tags': ['金蝶EAS', 'BI', 'VBA', 'RPA', 'Python']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·黄埔·云埔',
+ 'job_name': '数据分析专员（研发方向）',
+ 'job_salary': '\n          8000-10000元·13薪\n        ',
+ 'job_tags': ['数据分析', 'Sql', 'Python', 'SPSS', '理工科专业', '研发效能分析', '研发方向']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          3-5年\n        ',
+ 'job_location': '广州·天河·林和',
+ 'job_name': '数据库运维工程师（MySQL/Doris 方向）',
+ 'job_salary': '\n          1.2-1.6万·13薪\n        ',
+ 'job_tags': ['Python', 'Shell', 'SQL', 'DORIS', 'Linux', 'MySQL']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·荔湾·龙津',
+ 'job_name': '数据运维工程师',
+ 'job_salary': '\n          1.5-1.7万\n        ',
+ 'job_tags': ['Java', 'Python']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·海珠·赤岗',
+ 'job_name': '开发人员',
+ 'job_salary': '\n          7000-10000元\n        ',
+ 'job_tags': ['JavaScript',
+              'Python',
+              'C++',
+              'Spring',
+              'Mybatis',
+              'MySQL',
+              'Oracle',
+              'SQLServer']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          学历不限\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·天河·新塘',
+ 'job_name': '测试工程师（广州）',
+ 'job_salary': '\n          8000-10000元\n        ',
+ 'job_tags': ['Java',
+              'Python',
+              'Postman',
+              'Javascript',
+              'Selenium',
+              '软件测试',
+              '系统测试',
+              '性能测试']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·荔湾·龙津',
+ 'job_name': 'hadoop初级运维工程师',
+ 'job_salary': '\n          1.5-1.7万\n        ',
+ 'job_tags': ['Java', 'Python']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          5-10年\n        ',
+ 'job_location': '广州·黄埔·龙湖',
+ 'job_name': 'IT总监AI研究院院长',
+ 'job_salary': '\n          1.5-3万\n        ',
+ 'job_tags': ['Java', 'Python', 'SQL']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·天河·新塘',
+ 'job_name': '数据研发工程师（广州）',
+ 'job_salary': '\n          1-1.5万\n        ',
+ 'job_tags': ['数据运维',
+              '数据平台',
+              'Java',
+              'Scala',
+              'Hadoop',
+              'Kafka',
+              'SQL Server',
+              'Oracle',
+              'MySQL']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/CZ698074620.htm',
+ 'company_name': '\n          金碧物业\n        ',
+ 'company_staff_name': '\n          言丽娜·人事经理\n        ',
+ 'company_tag': '上市公司 | 10000人以上 | 物业管理 | \n          优选雇主\n        ',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·天河·新塘',
+ 'job_name': '数据研发工程师（广州）',
+ 'job_salary': '\n          1-1.5万\n        ',
+ 'job_tags': ['数据运维',
+              '数据平台',
+              'Java',
+              'Scala',
+              'Hadoop',
+              'Kafka',
+              'SQL Server',
+              'Oracle',
+              'MySQL']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/CZL1360239460.htm',
+ 'company_name': '\n          广东九悦科技有限公司\n        ',
+ 'company_staff_name': '\n          吴春艳·人事主管\n        ',
+ 'company_tag': '民营 | 20-99人 | 人工智能',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·天河·新塘',
+ 'job_name': '数据研发工程师（广州）',
+ 'job_salary': '\n          1-1.5万\n        ',
+ 'job_tags': ['数据运维',
+              '数据平台',
+              'Java',
+              'Scala',
+              'Hadoop',
+              'Kafka',
+              'SQL Server',
+              'Oracle',
+              'MySQL']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/CZL1441954410.htm',
+ 'company_name': '\n          广东粤桨产业科技有限公司\n        ',
+ 'company_staff_name': '\n          卜女士·HRM\n        ',
+ 'company_tag': '民营 | 20-99人 | 人工智能',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·天河·新塘',
+ 'job_name': '数据研发工程师（广州）',
+ 'job_salary': '\n          1-1.5万\n        ',
+ 'job_tags': ['数据运维',
+              '数据平台',
+              'Java',
+              'Scala',
+              'Hadoop',
+              'Kafka',
+              'SQL Server',
+              'Oracle',
+              'MySQL']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/CC435885233.htm',
+ 'company_name': '\n          广州山河智能机器股份有限公司\n        ',
+ 'company_staff_name': '\n          柏先生·招聘专员\n        ',
+ 'company_tag': '合资 | 100-299人 | 专用设备制造',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·天河·新塘',
+ 'job_name': '数据研发工程师（广州）',
+ 'job_salary': '\n          1-1.5万\n        ',
+ 'job_tags': ['数据运维',
+              '数据平台',
+              'Java',
+              'Scala',
+              'Hadoop',
+              'Kafka',
+              'SQL Server',
+              'Oracle',
+              'MySQL']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/CZL1390972590.htm',
+ 'company_name': '\n          广州市汇英科技有限公司\n        ',
+ 'company_staff_name': '\n          莫国龙·人事经理\n        ',
+ 'company_tag': '民营 | 100-299人 | 汽车零部件',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·天河·新塘',
+ 'job_name': '数据研发工程师（广州）',
+ 'job_salary': '\n          1-1.5万\n        ',
+ 'job_tags': ['数据运维',
+              '数据平台',
+              'Java',
+              'Scala',
+              'Hadoop',
+              'Kafka',
+              'SQL Server',
+              'Oracle',
+              'MySQL']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/CZ405838330.htm',
+ 'company_name': '\n          广州纳诺科技股份有限公司\n        ',
+ 'company_staff_name': '\n          郑女士·HR\n        ',
+ 'company_tag': '民营 | 300-499人 | 计算机软件 | \n          已上市\n        ',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·天河·新塘',
+ 'job_name': '数据研发工程师（广州）',
+ 'job_salary': '\n          1-1.5万\n        ',
+ 'job_tags': ['数据运维',
+              '数据平台',
+              'Java',
+              'Scala',
+              'Hadoop',
+              'Kafka',
+              'SQL Server',
+              'Oracle',
+              'MySQL']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/CZL1318355140.htm',
+ 'company_name': '\n          智联猎头\n        ',
+ 'company_staff_name': '\n          吴女士·猎头顾问\n        ',
+ 'company_tag': '其它 | 10000人以上 | 互联网',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·天河·新塘',
+ 'job_name': '数据研发工程师（广州）',
+ 'job_salary': '\n          1-1.5万\n        ',
+ 'job_tags': ['数据运维',
+              '数据平台',
+              'Java',
+              'Scala',
+              'Hadoop',
+              'Kafka',
+              'SQL Server',
+              'Oracle',
+              'MySQL']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/CZ291031320.htm',
+ 'company_name': '\n          广州尚航信息科技股份有限公司\n        ',
+ 'company_staff_name': '\n          李女士·招聘经理\n        ',
+ 'company_tag': '上市公司 | 100-299人 | 运营商/增值服务 | \n          D轮及以上\n        ',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·天河·新塘',
+ 'job_name': '数据研发工程师（广州）',
+ 'job_salary': '\n          1-1.5万\n        ',
+ 'job_tags': ['数据运维',
+              '数据平台',
+              'Java',
+              'Scala',
+              'Hadoop',
+              'Kafka',
+              'SQL Server',
+              'Oracle',
+              'MySQL']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/CZL1500923860.htm',
+ 'company_name': '\n          江西智诚达生物科技有限公司\n        ',
+ 'company_staff_name': '\n          李志鹏·人事经理\n        ',
+ 'company_tag': '100-299人 | 生物工程',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·天河·新塘',
+ 'job_name': '数据研发工程师（广州）',
+ 'job_salary': '\n          1-1.5万\n        ',
+ 'job_tags': ['数据运维',
+              '数据平台',
+              'Java',
+              'Scala',
+              'Hadoop',
+              'Kafka',
+              'SQL Server',
+              'Oracle',
+              'MySQL']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://zyjob.zhaopin.com/',
+ 'company_name': '\n          卓越教育\n        ',
+ 'company_staff_name': '\n          丁慧婷·人事经理\n        ',
+ 'company_tag': '民营 | 1000-9999人 | 培训/辅导服务 | \n          最佳雇主\n        ',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·天河·新塘',
+ 'job_name': '数据研发工程师（广州）',
+ 'job_salary': '\n          1-1.5万\n        ',
+ 'job_tags': ['数据运维',
+              '数据平台',
+              'Java',
+              'Scala',
+              'Hadoop',
+              'Kafka',
+              'SQL Server',
+              'Oracle',
+              'MySQL']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/%E5%B9%BF%E5%B7%9E%E5%A4%A9%E8%B5%90%E9%AB%98%E6%96%B0%E6%9D%90%E6%96%99%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8_CC137784469.htm',
+ 'company_name': '\n          天赐材料\n        ',
+ 'company_staff_name': '\n          梁女士·招聘专员\n        ',
+ 'company_tag': '上市公司 | 1000-9999人 | 新能源 | \n          最佳雇主\n        ',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·天河·新塘',
+ 'job_name': '数据研发工程师（广州）',
+ 'job_salary': '\n          1-1.5万\n        ',
+ 'job_tags': ['数据运维',
+              '数据平台',
+              'Java',
+              'Scala',
+              'Hadoop',
+              'Kafka',
+              'SQL Server',
+              'Oracle',
+              'MySQL']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/CZ131247800.htm',
+ 'company_name': '\n          威发系统(中国)有限公司\n        ',
+ 'company_staff_name': '\n          冯女士·招聘者\n        ',
+ 'company_tag': '外商独资 | 100-299人 | IT服务',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·天河·新塘',
+ 'job_name': '数据研发工程师（广州）',
+ 'job_salary': '\n          1-1.5万\n        ',
+ 'job_tags': ['数据运维',
+              '数据平台',
+              'Java',
+              'Scala',
+              'Hadoop',
+              'Kafka',
+              'SQL Server',
+              'Oracle',
+              'MySQL']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/CZ507780220.htm',
+ 'company_name': '\n          浙江翼菲智能科技股份有限公司\n        ',
+ 'company_staff_name': '\n          段建青·人事经理\n        ',
+ 'company_tag': '民营 | 500-999人 | 工业自动化 | \n          D轮及以上\n        ',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·天河·新塘',
+ 'job_name': '数据研发工程师（广州）',
+ 'job_salary': '\n          1-1.5万\n        ',
+ 'job_tags': ['数据运维',
+              '数据平台',
+              'Java',
+              'Scala',
+              'Hadoop',
+              'Kafka',
+              'SQL Server',
+              'Oracle',
+              'MySQL']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/CZ000573220.htm',
+ 'company_name': '\n          北京三维天地科技股份有限公司\n        ',
+ 'company_staff_name': '\n          韦女士·人事专员\n        ',
+ 'company_tag': '股份制企业 | 1000-9999人 | 计算机软件 | \n          优选雇主\n        ',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·天河·新塘',
+ 'job_name': '数据研发工程师（广州）',
+ 'job_salary': '\n          1-1.5万\n        ',
+ 'job_tags': ['数据运维',
+              '数据平台',
+              'Java',
+              'Scala',
+              'Hadoop',
+              'Kafka',
+              'SQL Server',
+              'Oracle',
+              'MySQL']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/P9/CC1204/0968/CC120409684.htm',
+ 'company_name': '\n          新讯数字科技(杭州)有限公司北京分公司\n        ',
+ 'company_staff_name': '\n          陈燃·HR\n        ',
+ 'company_tag': '民营 | 1000-9999人 | 运营商/增值服务',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·天河·新塘',
+ 'job_name': '数据研发工程师（广州）',
+ 'job_salary': '\n          1-1.5万\n        ',
+ 'job_tags': ['数据运维',
+              '数据平台',
+              'Java',
+              'Scala',
+              'Hadoop',
+              'Kafka',
+              'SQL Server',
+              'Oracle',
+              'MySQL']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/CZ507780220.htm',
+ 'company_name': '\n          浙江翼菲智能科技股份有限公司\n        ',
+ 'company_staff_name': '\n          段建青·人事经理\n        ',
+ 'company_tag': '民营 | 500-999人 | 工业自动化 | \n          D轮及以上\n        ',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·天河·新塘',
+ 'job_name': '数据研发工程师（广州）',
+ 'job_salary': '\n          1-1.5万\n        ',
+ 'job_tags': ['数据运维',
+              '数据平台',
+              'Java',
+              'Scala',
+              'Hadoop',
+              'Kafka',
+              'SQL Server',
+              'Oracle',
+              'MySQL']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/CZ537323020.htm',
+ 'company_name': '\n          万全德众\n        ',
+ 'company_staff_name': '\n          伍女士·人力行政经理\n        ',
+ 'company_tag': '民营 | 1000-9999人 | 医药制造 | \n          已上市\n        ',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·天河·新塘',
+ 'job_name': '数据研发工程师（广州）',
+ 'job_salary': '\n          1-1.5万\n        ',
+ 'job_tags': ['数据运维',
+              '数据平台',
+              'Java',
+              'Scala',
+              'Hadoop',
+              'Kafka',
+              'SQL Server',
+              'Oracle',
+              'MySQL']}
+2026-04-01 00:24:32 [scrapy.core.scraper] DEBUG: Scraped from <200 https://www.zhaopin.com/sou/jl763/kw01800U80EG06G03F01N0/p1>
+{'company_href': 'http://www.zhaopin.com/companydetail/P9/CC1204/0968/CC120409684.htm',
+ 'company_name': '\n          新讯数字科技(杭州)有限公司北京分公司\n        ',
+ 'company_staff_name': '\n          苏晓婷·招聘经理\n        ',
+ 'company_tag': '民营 | 1000-9999人 | 运营商/增值服务',
+ 'job_education': '\n          本科\n        ',
+ 'job_experience': '\n          1-3年\n        ',
+ 'job_location': '广州·天河·新塘',
+ 'job_name': '数据研发工程师（广州）',
+ 'job_salary': '\n          1-1.5万\n        ',
+ 'job_tags': ['数据运维',
+              '数据平台',
+              'Java',
+              'Scala',
+              'Hadoop',
+              'Kafka',
+              'SQL Server',
+              'Oracle',
+              'MySQL']}
+2026-04-01 00:24:32 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-04-01 00:24:32 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 468,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 75967,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 0.527737,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 3, 31, 16, 24, 32, 457437, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 347853,
+ 'httpcompression/response_count': 1,
+ 'item_scraped_count': 36,
+ 'items_per_minute': None,
+ 'log_count/DEBUG': 40,
+ 'log_count/INFO': 10,
+ 'response_received_count': 1,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'start_time': datetime.datetime(2026, 3, 31, 16, 24, 31, 929700, tzinfo=datetime.timezone.utc)}
+2026-04-01 00:24:32 [scrapy.core.engine] INFO: Spider closed (finished)
