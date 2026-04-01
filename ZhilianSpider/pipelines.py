@@ -15,7 +15,7 @@ class ZhilianspiderPipeline:
         self.writer = csv.DictWriter(self.fp, fieldnames=[
             'job_name', 'job_salary', 'job_location', 'job_experience',
             'job_education', 'job_tags', 'company_href', 'company_name',
-            'company_tag', 'company_staff_name'
+            'company_tag', 'company_staff_name', 'job_detail'
         ])
         self.writer.writeheader()
     # def open_spider(self, spider):

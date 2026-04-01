@@ -31,7 +31,8 @@ class ZhilianSpider(scrapy.Spider):
             job_education = job_list.xpath('.//div[@class="jobinfo__other-info-item"][3]/text()').extract_first()
             job_tags = job_list.xpath(".//div[@class='jobinfo__tag']//div/text()").extract()
             # 公司信息
-            company_href = company_list.xpath('.//div/a/@href').extract_first()
+            company_href = job_list.xpath('.//a[@class="jobinfo__name"]/@href').extract_first()
+            # print(company_href)
             company_name = company_list.xpath('.//div/a/text()').extract_first()
             company_employ_tag = company_list.xpath(".//div[@class='companyinfo__employ-tag']/text()").extract_first()
             company_tag_list = company_list.xpath(".//div[@class='joblist-box__item-tag']/text()").extract()
@@ -39,65 +40,54 @@ class ZhilianSpider(scrapy.Spider):
             if company_employ_tag:
                 company_tags = company_tags + ' | ' + company_employ_tag
             company_staff_name = company_list.xpath(".//div[@class='companyinfo__staff-name']/text()").extract_first()
-            jobInfo = ZhilianspiderItem(
-            job_name=job_name,
-            job_salary=job_salary,
-            job_location=job_location,
-            job_experience=job_experience,
-            job_education=job_education,
-            job_tags=job_tags,
-            company_href=company_href,
-            company_name=company_name,
-            company_tag=company_tags,
-            company_staff_name=company_staff_name,
-        )
-            yield jobInfo
-        if self.page < 20:
+        #爬取页数
+
+
+            base_data = {
+                "job_name": job_name,
+                "job_salary": job_salary,
+                "job_location": job_location,
+                "job_experience": job_experience,
+                "job_education": job_education,
+                "job_tags": job_tags,
+                "company_href": company_href,
+                "company_name": company_name,
+                "company_tag": company_tags,
+                "company_staff_name": company_staff_name,
+            }
+            # 将爬取的数据放到jobInfo中
+            yield scrapy.Request(
+                url=company_href,
+                # callback=self.parse_company：指定用哪个函数处理子页面
+                callback=self.parse_company,
+                # dont_filter=True,
+                meta={"base_data": base_data} # 传递基础数据到子解析函数
+            )
+        if self.page < 3:
             self.page += 1
             url = self.base_url + str(self.page)
             yield scrapy.Request(
                 url=url,
-                callback=self.parse, # 指定用哪个函数处理子页面 def parse(self, response):
+                callback=self.parse,  # 指定用哪个函数处理子页面 def parse(self, response):
             )
-    #         base_data = {
-    #             "job_name": job_name,
-    #             "job_salary": job_salary,
-    #             "job_location": job_location,
-    #             "job_experience": job_experience,
-    #             "job_education": job_education,
-    #             "job_tags": job_tags,
-    #             "company_href": company_href,
-    #             "company_name": company_name,
-    #             "company_tag": company_tags,
-    #             "company_staff_name": company_staff_name,
-    #         }
-    #         # 将爬取的数据放到jobInfo中
-    #         yield scrapy.Request(
-    #             url=company_href,
-    #             # callback=self.parse_company：指定用哪个函数处理子页面
-    #             callback=self.parse_company,
-    #             # dont_filter=True,
-    #             meta={"base_data": base_data} # 传递基础数据到子解析函数
-    #         )
-            
-    # def parse_company(self, response):
-    #     base_data = response.meta.get["base_data",{}]
-    #     # 从公司详情页中提取更多信息
-    #     job_detail = response.xpath('//div[@class="describtion-card__detail-content"]/text()').extract()
-    #     job_detail = '\n'.join([item.strip() for item in job_detail_list if item.strip()])  # 清理空字符并拼接
-    #     # 4. 构建完整Item并赋值job_detail
-    #     jobInfo = ZhilianspiderItem(
-    #         job_name=base_data.get('job_name'),
-    #         job_salary=base_data.get('job_salary'),
-    #         job_location=base_data.get('job_location'),
-    #         job_experience=base_data.get('job_experience'),
-    #         job_education=base_data.get('job_education'),
-    #         job_tags=base_data.get('job_tags'),
-    #         company_href=base_data.get('company_href'),
-    #         company_name=base_data.get('company_name'),
-    #         company_tag=base_data.get('company_tag'),
-    #         company_staff_name=base_data.get('company_staff_name'),
-    #         job_detail=job_detail  # 赋值解析后的详情数据
-    #     )
-    #     yield jobInfo
-        
+    def parse_company(self, response):
+        base_data = response.meta.get("base_data",{})
+        # 从公司详情页中提取更多信息
+        job_detail_list = response.xpath('//div[@class="describtion-card__detail-content"]/text()').extract()
+        job_detail = '\n'.join([item.strip() for item in job_detail_list if item.strip()])  # 清理空字符并拼接
+        # 4. 构建完整Item并赋值job_detail
+        jobInfo = ZhilianspiderItem(
+            job_name=base_data.get('job_name'),
+            job_salary=base_data.get('job_salary'),
+            job_location=base_data.get('job_location'),
+            job_experience=base_data.get('job_experience'),
+            job_education=base_data.get('job_education'),
+            job_tags=base_data.get('job_tags'),
+            company_href=base_data.get('company_href'),
+            company_name=base_data.get('company_name'),
+            company_tag=base_data.get('company_tag'),
+            company_staff_name=base_data.get('company_staff_name'),
+            job_detail=job_detail  # 赋值解析后的详情数据
+        )
+        yield jobInfo
+
