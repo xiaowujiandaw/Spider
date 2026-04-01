@@ -8,6 +8,7 @@
 from itemadapter import ItemAdapter
 import csv
 
+
 class ZhilianspiderPipeline:
     def open_spider(self, spider):
         self.fp = open('job.csv', 'w', encoding='utf-8-sig', newline='')
@@ -28,6 +29,6 @@ class ZhilianspiderPipeline:
     def close_spider(self, spider):
         self.fp.close()
 
-class ZhilianSpiderPipeline_company:
-    def process_item(self, item, spider):
-        return item
+# class ZhilianSpiderPipeline_company:
+#     def process_item(self, item, spider):
+#         return item

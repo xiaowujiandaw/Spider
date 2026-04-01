@@ -29,3 +29,5 @@ class ZhilianspiderItem(scrapy.Item):
     company_tag = scrapy.Field()
     # 招聘人员
     company_staff_name = scrapy.Field()
+    # 职位详情
+    job_detail = scrapy.Field()
